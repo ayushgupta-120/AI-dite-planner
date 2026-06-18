@@ -1,1 +1,1 @@
-# AI-dite-planner
+# AI-diet-planner
